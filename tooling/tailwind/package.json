@@ -1,0 +1,6 @@
+{
+  "name": "@tienda/tailwind",
+  "version": "0.0.1",
+  "private": true,
+  "files": ["theme.css"]
+}

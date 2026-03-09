@@ -1,0 +1,17 @@
+/**
+ * Spacing tokens — use in Tailwind with e.g. p-[var(--space-md)]
+ * Mobile: min 16px horizontal padding.
+ * Desktop: min 24px horizontal padding for main containers.
+ */
+:root {
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 48px;
+  --space-2xl: 80px;
+
+  /* Responsive container padding */
+  --container-px-mobile: 16px;
+  --container-px-desktop: 24px;
+}

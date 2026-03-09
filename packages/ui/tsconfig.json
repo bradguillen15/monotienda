@@ -1,0 +1,4 @@
+{
+  "extends": "@tienda/tsconfig/react.json",
+  "include": ["src"]
+}

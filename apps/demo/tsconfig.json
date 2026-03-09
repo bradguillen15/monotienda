@@ -1,0 +1,10 @@
+{
+  "extends": "@tienda/tsconfig/react.json",
+  "include": ["src"],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@tienda/core",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@tanstack/react-query": "^5.40.0",
+    "@tienda/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@tienda/tsconfig": "workspace:*",
+    "typescript": "^5.4.0",
+    "react": "^19.0.0",
+    "@types/react": "^19.0.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}

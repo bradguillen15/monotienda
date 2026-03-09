@@ -1,0 +1,14 @@
+{
+  "name": "@tienda/firebase",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@tienda/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@tienda/tsconfig": "workspace:*",
+    "typescript": "^5.4.0"
+  }
+}

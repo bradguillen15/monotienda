@@ -1,0 +1,49 @@
+/**
+ * Theme tokens: --store-* (por applyStoreTheme).
+ * Fallbacks: paleta minimalista premium (stone + accent).
+ */
+@theme {
+  --color-primary: var(--store-primary, #C8973A);
+  --color-on-primary: var(--store-on-primary, #ffffff);
+  --color-primary-container: var(--store-primary-container, #F5EDD6);
+  --color-on-primary-container: var(--store-on-primary-container, #1C1917);
+
+  --color-secondary: var(--store-secondary, #57534E);
+  --color-on-secondary: var(--store-on-secondary, #ffffff);
+  --color-secondary-container: var(--store-secondary-container, #E7E5E4);
+  --color-on-secondary-container: var(--store-on-secondary-container, #1C1917);
+
+  --color-tertiary: var(--store-tertiary, #57534E);
+  --color-on-tertiary: var(--store-on-tertiary, #ffffff);
+  --color-tertiary-container: var(--store-tertiary-container, #F5F5F4);
+  --color-on-tertiary-container: var(--store-on-tertiary-container, #1C1917);
+
+  --color-error: var(--store-error, #BA1A1A);
+  --color-on-error: var(--store-on-error, #ffffff);
+  --color-error-container: var(--store-error-container, #F5F5F4);
+  --color-on-error-container: var(--store-on-error-container, #410002);
+
+  --color-surface: var(--store-surface, #FAFAF9);
+  --color-on-surface: var(--store-on-surface, #1C1917);
+  --color-surface-dim: var(--store-surface-dim, #D6D3D1);
+  --color-surface-bright: var(--store-surface-bright, #FAFAF9);
+  --color-surface-container-lowest: var(--store-surface-container-lowest, #ffffff);
+  --color-surface-container-low: var(--store-surface-container-low, #F5F5F4);
+  --color-surface-container: var(--store-surface-container, #F5F5F4);
+  --color-surface-container-high: var(--store-surface-container-high, #E7E5E4);
+  --color-surface-container-highest: var(--store-surface-container-highest, #E7E5E4);
+  --color-on-surface-variant: var(--store-on-surface-variant, #57534E);
+  --color-inverse-surface: var(--store-inverse-surface, #1C1917);
+  --color-inverse-on-surface: var(--store-inverse-on-surface, #FAFAF9);
+
+  --color-outline: var(--store-outline, #A8A29E);
+  --color-outline-variant: var(--store-outline-variant, #E7E5E4);
+
+  --font-body: var(--store-font-body, "DM Mono", monospace);
+  --font-display: var(--store-font-display, "Fraunces", Georgia, serif);
+
+  /* Sin sombras fuertes — elevación por color de fondo */
+  --shadow-1: none;
+  --shadow-2: none;
+  --shadow-3: none;
+}

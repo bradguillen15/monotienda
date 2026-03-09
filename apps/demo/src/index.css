@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "@tienda/tailwind/theme.css";
+@import "./styles/tokens.css";
+@import "./styles/premium-theme.css";
+
+@source "../../../packages/ui/src";
+
+/* Reset dentro de @layer base para que las utilidades de Tailwind puedan sobreescribir */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--store-surface, #FAFAF9);
+    color: var(--store-on-surface, #1C1917);
+    font-family: var(--store-font-body, "DM Mono", monospace);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+::selection {
+  background: #F5EDD6;
+  color: #1C1917;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D3D1;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A29E;
+}
+
+*:focus-visible {
+  outline: 1px solid #C8973A;
+  outline-offset: 2px;
+}

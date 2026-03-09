@@ -1,0 +1,58 @@
+/**
+ * Digitron design tokens — tech dark blue
+ * Negocio: reparación de electrónicos, Alajuela CR
+ */
+@theme {
+  /* Slate — base dark tech */
+  --color-slate-950: #020617;
+  --color-slate-900: #0f172a;
+  --color-slate-800: #1e293b;
+  --color-slate-700: #334155;
+  --color-slate-600: #475569;
+  --color-slate-500: #64748b;
+  --color-slate-400: #94a3b8;
+  --color-slate-300: #cbd5e1;
+  --color-slate-200: #e2e8f0;
+  --color-slate-100: #f1f5f9;
+  --color-slate-50: #f8fafc;
+
+  /* Stone — mantener por compatibilidad con componentes shared */
+  --color-stone-950: #020617;
+  --color-stone-900: #0f172a;
+  --color-stone-800: #1e293b;
+  --color-stone-700: #334155;
+  --color-stone-600: #475569;
+  --color-stone-500: #64748b;
+  --color-stone-400: #94a3b8;
+  --color-stone-300: #cbd5e1;
+  --color-stone-200: #1e293b;
+  --color-stone-100: #1e293b;
+  --color-stone-50: #0f172a;
+
+  /* Acento eléctrico azul */
+  --color-accent: #3b82f6;
+  --color-accent-light: #dbeafe;
+  --color-accent-dark: #1d4ed8;
+
+  /* Tipografía técnica */
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-serif: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+  /* Escala tipográfica */
+  --font-size-2xs: 10px;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 36px;
+  --font-size-4xl: 48px;
+  --font-size-5xl: 64px;
+
+  /* Border radius */
+  --radius: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
